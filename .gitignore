@@ -56,3 +56,10 @@ __pycache__/
 .rules/
 .trae/
 .windsurf/
+# 敏感文件
+import_batch_audio.cjs
+import_new_audio_data.cjs
+import_urls_all.cjs
+scripts/restore-with-auth.mjs
+test_recordPodcastLink.cjs
+*.bak
