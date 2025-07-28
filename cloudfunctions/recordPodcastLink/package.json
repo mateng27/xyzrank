@@ -1,8 +1,14 @@
 {
   "name": "recordPodcastLink",
   "version": "1.0.0",
+  "description": "记录用户提交的播客链接",
   "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "MIT",
   "dependencies": {
-    "@cloudbase/node-sdk": "^3.10.0"
+    "@cloudbase/node-sdk": "^2.9.0"
   }
-} 
+}

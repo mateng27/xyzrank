@@ -40,3 +40,19 @@ logs/
 __pycache__/
 *.py[cod]
 *$py.class
+
+# 敏感信息
+.mcp.json
+.augment-guidelines
+.claude/
+.clinerules/
+.codebuddy/
+.codex/
+.comate/
+.cursor/
+.gemini/
+.lingma/
+.roo/
+.rules/
+.trae/
+.windsurf/
