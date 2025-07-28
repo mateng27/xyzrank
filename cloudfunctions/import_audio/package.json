@@ -1,0 +1,9 @@
+{
+  "name": "import_audio",
+  "version": "1.0.0",
+  "description": "导入音频数据到数据库",
+  "main": "index.js",
+  "dependencies": {
+    "@cloudbase/node-sdk": "^2.4.1"
+  }
+}

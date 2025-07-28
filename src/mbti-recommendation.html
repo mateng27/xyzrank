@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MBTI播客推荐 - 发现适合你的声音</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .mbti-badge {
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-sm border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="../index.html" class="flex items-center space-x-2">
+                        <i class="fas fa-arrow-left text-gray-600"></i>
+                        <span class="text-gray-600">返回首页</span>
+                    </a>
+                </div>
+                <div class="flex items-center">
+                    <h1 class="text-xl font-bold text-gray-900">MBTI播客推荐</h1>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主要内容 -->
+    <div class="max-w-4xl mx-auto px-4 py-8">
+        <!-- 欢迎区域 -->
+        <div class="gradient-bg rounded-2xl p-8 text-white mb-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold mb-4">发现适合你的播客声音</h2>
+                <p class="text-lg opacity-90 mb-6">通过MBTI人格类型测试，为你推荐最匹配的播客节目</p>
+                <div class="flex justify-center space-x-4">
+                    <div class="bg-white/20 rounded-lg p-4">
+                        <i class="fas fa-brain text-2xl mb-2"></i>
+                        <p class="text-sm">科学测试</p>
+                    </div>
+                    <div class="bg-white/20 rounded-lg p-4">
+                        <i class="fas fa-podcast text-2xl mb-2"></i>
+                        <p class="text-sm">精准推荐</p>
+                    </div>
+                    <div class="bg-white/20 rounded-lg p-4">
+                        <i class="fas fa-heart text-2xl mb-2"></i>
+                        <p class="text-sm">个性化</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MBTI测试区域 -->
+        <div id="mbti-test" class="bg-white rounded-xl shadow-lg p-6 mb-8">
+            <div class="text-center mb-6">
+                <h3 class="text-2xl font-bold text-gray-900 mb-2">MBTI人格类型测试</h3>
+                <p class="text-gray-600">回答以下问题，了解你的人格类型</p>
+            </div>
+
+            <!-- 测试进度 -->
+            <div class="mb-6">
+                <div class="flex justify-between text-sm text-gray-600 mb-2">
+                    <span>进度</span>
+                    <span id="progress-text">0/12</span>
+                </div>
+                <div class="w-full bg-gray-200 rounded-full h-2">
+                    <div id="progress-bar" class="bg-blue-600 h-2 rounded-full transition-all duration-300" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <!-- 测试问题 -->
+            <div id="question-container">
+                <!-- 问题将通过JavaScript动态生成 -->
+            </div>
+
+            <!-- 测试按钮 -->
+            <div class="flex justify-between mt-6">
+                <button id="prev-btn" class="px-6 py-2 bg-gray-300 text-gray-700 rounded-lg hover:bg-gray-400 transition-colors disabled:opacity-50" disabled>
+                    上一题
+                </button>
+                <button id="next-btn" class="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors">
+                    下一题
+                </button>
+            </div>
+        </div>
+
+        <!-- 结果展示区域 -->
+        <div id="result-section" class="hidden">
+            <!-- MBTI结果 -->
+            <div class="bg-white rounded-xl shadow-lg p-6 mb-8">
+                <div class="text-center mb-6">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">你的MBTI类型</h3>
+                    <div id="mbti-type" class="text-4xl font-bold mbti-badge mb-4"></div>
+                    <div id="mbti-description" class="text-gray-600"></div>
+                </div>
+            </div>
+
+            <!-- 推荐播客 -->
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6 text-center">为你推荐的播客</h3>
+                <div id="recommendations" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- 推荐内容将通过JavaScript动态生成 -->
+                </div>
+            </div>
+
+            <!-- 重新测试按钮 -->
+            <div class="text-center mt-8">
+                <button id="restart-btn" class="px-8 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors">
+                    重新测试
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="mbti-recommendation.js"></script>
+</body>
+</html>

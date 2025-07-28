@@ -1,0 +1,66 @@
+{
+  "envId": "podcast-tool-4gp3wuuv7c2e4074",
+  "functionRoot": "./cloudfunctions",
+  "functions": [
+    {
+      "name": "crawler_node_v2",
+      "runtime": "Nodejs18.15",
+      "memorySize": 256,
+      "timeout": 300,
+      "triggers": [
+        {
+          "type": "timer",
+          "name": "dailyUserSubmit",
+          "config": "0 0 1 * * * *"
+        },
+        {
+          "type": "timer",
+          "name": "weeklyUpdate",
+          "config": "0 0 2 * * 1 *"
+        },
+        {
+          "type": "timer",
+          "name": "monthlyUpdate",
+          "config": "0 0 3 1 * * *"
+        }
+      ]
+    },
+    {
+      "name": "init_db",
+      "runtime": "Nodejs18.15",
+      "memorySize": 128,
+      "timeout": 60
+    },
+    {
+      "name": "recordPodcastLink",
+      "runtime": "Nodejs18.15",
+      "memorySize": 128,
+      "timeout": 60,
+      "triggers": [
+        {
+          "type": "http",
+          "name": "httpTrigger",
+          "config": "path=/api/recordPodcastLink method=POST"
+        }
+      ]
+    }
+  ],
+  "static": {
+    "root": "./dist",
+    "index": "index.html",
+    "error": "index.html"
+  },
+  "framework": {
+    "name": "vue",
+    "plugins": {
+      "client": {
+        "use": "@cloudbase/framework-plugin-website",
+        "inputs": {
+          "buildCommand": "npm run build",
+          "outputPath": "dist",
+          "cloudPath": "/"
+        }
+      }
+    }
+  }
+} 

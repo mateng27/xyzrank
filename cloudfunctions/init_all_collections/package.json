@@ -1,0 +1,14 @@
+{
+  "name": "init_all_collections",
+  "version": "1.0.0",
+  "description": "初始化所有数据库集合",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@cloudbase/node-sdk": "^2.9.1"
+  }
+}

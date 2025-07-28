@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>测试最新日期</title>
+  <meta charset="utf-8">
+  <script src="https://cdn.jsdelivr.net/npm/@cloudbase/js-sdk/dist/cloudbase.full.js"></script>
+</head>
+<body>
+  <h1>测试数据库中最新的get_time</h1>
+  <div id="result" style="white-space: pre-wrap; font-family: monospace;"></div>
+
+  <script>
+    // 输出日志到页面
+    function log(message) {
+      const resultDiv = document.getElementById('result');
+      resultDiv.innerHTML += message + '\n';
+      console.log(message);
+    }
+
+    // 初始化云开发
+    const app = cloudbase.init({
+      env: 'cloud1-3gornfylb461f68d'
+    });
+
+    // 匿名登录并查询数据库
+    async function testLatestDate() {
+      try {
+        // 登录
+        const auth = app.auth();
+        await auth.signInAnonymously();
+        log('已登录');
+        
+        // 查询数据库
+        const db = app.database();
+        
+        // 方法1：使用orderBy查询
+        log('方法1：使用orderBy查询最新记录');
+        const result1 = await db.collection('podcast_data')
+          .orderBy('get_time', 'desc')
+          .limit(10)
+          .get();
+        
+        if (result1.data && result1.data.length > 0) {
+          log('查询结果（前10条）:');
+          result1.data.forEach((record, index) => {
+            log(`[${index+1}] ${record.album_name || '未知播客'}: ${record.get_time}`);
+          });
+        } else {
+          log('未查询到记录');
+        }
+        
+        // 方法2：获取部分记录并在内存中排序
+        log('\n方法2：获取部分记录并在内存中排序');
+        // 由于记录可能很多，我们只获取最近1000条
+        const result2 = await db.collection('podcast_data')
+          .limit(1000)
+          .get();
+        
+        if (result2.data && result2.data.length > 0) {
+          log(`共查询到 ${result2.data.length} 条记录`);
+          
+          // 按get_time排序
+          const sorted = result2.data
+            .filter(item => item.get_time) // 过滤掉没有get_time的记录
+            .sort((a, b) => {
+              try {
+                const dateA = new Date(a.get_time.replace(/-/g, '/'));
+                const dateB = new Date(b.get_time.replace(/-/g, '/'));
+                return dateB - dateA; // 降序排序
+              } catch (e) {
+                return 0;
+              }
+            });
+          
+          log('排序后的前10条记录:');
+          sorted.slice(0, 10).forEach((record, index) => {
+            log(`[${index+1}] ${record.album_name || '未知播客'}: ${record.get_time}`);
+          });
+          
+          // 统计每个日期的记录数量
+          const dateCounts = {};
+          sorted.forEach(record => {
+            const date = record.get_time.split(' ')[0]; // 只取日期部分
+            dateCounts[date] = (dateCounts[date] || 0) + 1;
+          });
+          
+          log('\n各日期的记录数量:');
+          Object.entries(dateCounts)
+            .sort((a, b) => new Date(b[0]) - new Date(a[0])) // 按日期降序排序
+            .slice(0, 10) // 只显示前10个日期
+            .forEach(([date, count]) => {
+              log(`${date}: ${count}条记录`);
+            });
+        } else {
+          log('未查询到记录');
+        }
+        
+      } catch (error) {
+        log('测试失败: ' + error.message);
+        console.error('测试失败:', error);
+      }
+    }
+
+    // 执行测试
+    testLatestDate();
+  </script>
+</body>
+</html>

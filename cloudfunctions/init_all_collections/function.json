@@ -1,0 +1,8 @@
+{
+  "name": "init_all_collections",
+  "timeout": 60,
+  "envVariables": {},
+  "runtime": "Nodejs18.15",
+  "memorySize": 128,
+  "handler": "index.main"
+}

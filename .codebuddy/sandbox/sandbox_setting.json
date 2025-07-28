@@ -1,0 +1,20 @@
+{
+  "path": "/Volumes/时间机器-Apple/AI coding/xyzrank_v3/dist",
+  "desc": "这是一个Vue.js播客推荐前端项目，包含MBTI个性化推荐功能和优化的随机音频推荐，支持响应式设计和云端数据库集成",
+  "id": "5cb5fd6e0d774653a5f53c55ff6a608e",
+  "data": {
+    "spaceKey": "5cb5fd6e0d774653a5f53c55ff6a608e",
+    "connections": {
+      "webIDE": "https://5cb5fd6e0d774653a5f53c55ff6a608e.ap-singapore.cloudstudio.club",
+      "preview": "https://5cb5fd6e0d774653a5f53c55ff6a608e--{port}.ap-singapore.cloudstudio.club",
+      "api": "https://5cb5fd6e0d774653a5f53c55ff6a608e--api.ap-singapore.cloudstudio.club",
+      "pty": "https://5cb5fd6e0d774653a5f53c55ff6a608e--pty.ap-singapore.cloudstudio.club"
+    }
+  },
+  "config": {
+    "api": "https://5cb5fd6e0d774653a5f53c55ff6a608e--api.ap-singapore.cloudstudio.club",
+    "pty": "https://5cb5fd6e0d774653a5f53c55ff6a608e--pty.ap-singapore.cloudstudio.club",
+    "region": "ap-shanghai",
+    "spaceKey": "5cb5fd6e0d774653a5f53c55ff6a608e"
+  }
+}

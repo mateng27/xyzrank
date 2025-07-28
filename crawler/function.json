@@ -1,0 +1,11 @@
+{
+  "runtime": "Python3.9",
+  "entry": "index.main_handler",
+  "triggers": [
+    {
+      "name": "crawler-timer",
+      "type": "timer",
+      "config": "0 0 * * 1"
+    }
+  ]
+} 

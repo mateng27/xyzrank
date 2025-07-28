@@ -1,0 +1,22 @@
+{
+  "timeout": 60,
+  "runtime": "Nodejs18.15",
+  "envVariables": {},
+  "triggers": [
+    {
+      "name": "dailyUserSubmit",
+      "type": "timer",
+      "config": "0 0 1 * * * *"
+    },
+    {
+      "name": "weeklyUpdate",
+      "type": "timer",
+      "config": "0 0 2 * * 1 * "
+    },
+    {
+      "name": "monthlyUpdate",
+      "type": "timer",
+      "config": "0 0 3 1 * * *"
+    }
+  ]
+}
