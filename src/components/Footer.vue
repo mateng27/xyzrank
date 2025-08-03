@@ -10,6 +10,40 @@
           {{ showAdmin ? '隐藏管理' : '管理面板' }}
         </button>
       </p>
+      
+      <!-- 服务支持信息 -->
+      <div class="mt-4 pt-4 border-t border-gray-100">
+        <p class="text-xs text-gray-500 mb-2">🛠️ 技术支持</p>
+        <div class="flex flex-wrap justify-center items-center gap-4 text-xs text-gray-400">
+          <div class="flex items-center gap-1">
+            <span>🤖</span>
+            <a href="https://codebuddy.ai" target="_blank" class="hover:text-[#f6bf37] transition">CodeBuddy AI</a>
+          </div>
+          <div class="flex items-center gap-1">
+            <span>☁️</span>
+            <a href="https://cloud.tencent.com/product/tcb" target="_blank" class="hover:text-[#f6bf37] transition">腾讯云开发</a>
+          </div>
+          <div class="flex items-center gap-1">
+            <span>🗄️</span>
+            <a href="https://cloud.tencent.com/product/tcb" target="_blank" class="hover:text-[#f6bf37] transition">云数据库</a>
+          </div>
+          <div class="flex items-center gap-1">
+            <span>⚡</span>
+            <a href="https://vitejs.dev" target="_blank" class="hover:text-[#f6bf37] transition">Vite</a>
+          </div>
+          <div class="flex items-center gap-1">
+            <span>💚</span>
+            <a href="https://vuejs.org" target="_blank" class="hover:text-[#f6bf37] transition">Vue.js</a>
+          </div>
+          <div class="flex items-center gap-1">
+            <span>🎨</span>
+            <a href="https://tailwindcss.com" target="_blank" class="hover:text-[#f6bf37] transition">Tailwind CSS</a>
+          </div>
+        </div>
+        <p class="text-xs text-gray-400 mt-2">
+          感谢以上服务和技术栈的支持，让这个项目得以实现
+        </p>
+      </div>
     </aside>
   </footer>
 </template>

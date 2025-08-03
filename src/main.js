@@ -1,8 +1,10 @@
 import { createApp } from 'vue'
 import { createRouter, createWebHashHistory } from 'vue-router'
-import './style.css'
 import App from './App.vue'
 import AnalyticsPlugin from './plugins/analytics'
+
+// 导入样式
+import './style.css'
 
 // 导入页面组件
 import HomePage from './pages/HomePage.vue'
@@ -13,6 +15,7 @@ const routes = [
   { path: '/', component: HomePage },
   { path: '/podcast/:id', component: PodcastDetail },
   { path: '/mbti-recommendation', component: () => import('./pages/MBTIRecommendation.vue') },
+  { path: '/rss', component: () => import('./pages/RSSSubscription.vue') },
   { path: '/:pathMatch(.*)*', redirect: '/' } // 404重定向到首页
 ]
 
@@ -35,4 +38,4 @@ app.use(AnalyticsPlugin, {
 })
 
 // 挂载应用
-app.mount('#app') 
+app.mount('#app')

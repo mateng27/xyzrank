@@ -1,0 +1,109 @@
+{
+  "totalUrls": 823,
+  "batchSize": 50,
+  "totalBatches": 17,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/602142f90c19368f750c6425",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/6466cd1b3e7eacdbc72e09c2"
+    },
+    {
+      "batchIndex": 2,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/646f5edeff26d19c59d05e45",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/65ba1a11bbb166245bc4423f"
+    },
+    {
+      "batchIndex": 3,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/65bf412fa34d82a6cf7c3a6b",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/665b098d94977a26ef7867cd"
+    },
+    {
+      "batchIndex": 4,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/665bec3294977a26ef919bbf",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/66cbe9d51af21c81410fadfa"
+    },
+    {
+      "batchIndex": 5,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/66cd75888c091a18513caf60",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/67075d9881cdab3a93f8c3c3"
+    },
+    {
+      "batchIndex": 6,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/6707e78a4ed8b3d48400cc40",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/67287bd8f72a0ae8ee4444e3"
+    },
+    {
+      "batchIndex": 7,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/672895235c8874d952e78a51",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/674548be8d1233fb0d182afc"
+    },
+    {
+      "batchIndex": 8,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/6746c00e74a0ba6d3a7e1eb6",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/675edee96a3e442adb94764a"
+    },
+    {
+      "batchIndex": 9,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/675eeb5884447b1bd011ccf0",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/67757c0a9b73df5c10f105ba"
+    },
+    {
+      "batchIndex": 10,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/6775e2ac0a32119d9654fddd",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/678b1812a67e66bc0747069b"
+    },
+    {
+      "batchIndex": 11,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/678b19b2b0373dc569bf69e7",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/67af0fb622611ce74cd5bb57"
+    },
+    {
+      "batchIndex": 12,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/67af129c945d38198d303a2b",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/67c7213b8315c114626cd36d"
+    },
+    {
+      "batchIndex": 13,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/67c7c894fe520053f0116088",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/67e42898f1fff5e25f0bdca2"
+    },
+    {
+      "batchIndex": 14,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/67e49d2a0e47b790dea7ba30",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/6805ca21c582757d818753d7"
+    },
+    {
+      "batchIndex": 15,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/6805e696e061bf9b1aab9f28",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/68244478a8075bf7af432f37"
+    },
+    {
+      "batchIndex": 16,
+      "urlCount": 50,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/6824996f80a6adaf698c775b",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/68523c2acbff0c6ba39ac006"
+    },
+    {
+      "batchIndex": 17,
+      "urlCount": 23,
+      "firstUrl": "https://www.xiaoyuzhoufm.com/podcast/6852597f623325fdaf1d3389",
+      "lastUrl": "https://www.xiaoyuzhoufm.com/podcast/686b6c86b3a4178b9fe48f45"
+    }
+  ]
+}

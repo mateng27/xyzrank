@@ -5,8 +5,11 @@
       <div>
         <div class="text-2xl md:text-3xl font-bold text-gray-900 mb-1">小宇宙播客查询工具</div>
         <div class="flex flex-wrap items-center gap-4">
-          <button @click="goToMBTI" class="text-sm bg-white/20 hover:bg-white/30 text-gray-800 px-3 py-1 rounded-full transition-colors duration-200 font-medium">
+          <button @click="handleMBTIClick" class="text-sm bg-white/20 hover:bg-white/30 text-gray-800 px-3 py-1 rounded-full transition-colors duration-200 font-medium">
             🧠 MBTI个性化推荐
+          </button>
+          <button @click="handleRSSClick" class="text-sm bg-white/20 hover:bg-white/30 text-gray-800 px-3 py-1 rounded-full transition-colors duration-200 font-medium">
+            📡 RSS 订阅源
           </button>
         </div>
       </div>
@@ -687,8 +690,38 @@ if (import.meta.env.DEV) {
   window.searchSpecificAudio = searchSpecificAudio;
 }
 
+function handleMBTIClick() {
+  console.log('🧠 点击MBTI按钮，准备跳转...');
+  try {
+    router.push('/mbti-recommendation');
+    console.log('✅ MBTI跳转成功');
+  } catch (error) {
+    console.error('❌ MBTI跳转失败:', error);
+  }
+}
+
+function handleRSSClick() {
+  console.log('📡 点击RSS按钮，准备跳转...');
+  try {
+    router.push('/rss');
+    console.log('✅ RSS跳转成功');
+  } catch (error) {
+    console.error('❌ RSS跳转失败:', error);
+  }
+}
+
 function goToMBTI() {
+  console.log('跳转到MBTI页面');
   router.push('/mbti-recommendation');
+}
+
+function goToRSSFeed() {
+  console.log('跳转到RSS页面');
+  try {
+    router.push('/rss');
+  } catch (error) {
+    console.error('路由跳转失败:', error);
+  }
 }
 
 async function onCheckRank() {

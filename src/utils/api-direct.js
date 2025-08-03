@@ -196,9 +196,9 @@ export async function fetchPodcasts({ search = '', sort = 'subscribeCount', orde
   if (search) {
     const s = search.toLowerCase();
     list = list.filter(p =>
-      (p.title && p.title.toLowerCase().includes(s)) ||
-      (p.host && p.host.toLowerCase().includes(s)) ||
-      (p.description && p.description.toLowerCase().includes(s))
+      (p.title && typeof p.title === 'string' && p.title.toLowerCase().includes(s)) ||
+      (p.host && typeof p.host === 'string' && p.host.toLowerCase().includes(s)) ||
+      (p.description && typeof p.description === 'string' && p.description.toLowerCase().includes(s))
     );
   }
   if (category) {

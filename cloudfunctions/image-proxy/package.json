@@ -1,0 +1,16 @@
+{
+  "name": "image-proxy",
+  "version": "1.0.0",
+  "description": "图片代理云函数，解决RSS封面图片跨域问题",
+  "main": "index.js",
+  "dependencies": {
+    "@cloudbase/node-sdk": "^3.10.1",
+    "axios": "^1.6.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["image", "proxy", "cors"],
+  "author": "mateng",
+  "license": "MIT"
+} 

@@ -1,0 +1,9 @@
+{
+  "name": "compare_urls",
+  "version": "1.0.0",
+  "description": "对比本地URL和云端数据库",
+  "main": "index.js",
+  "dependencies": {
+    "@cloudbase/node-sdk": "^3.10.0"
+  }
+} 
